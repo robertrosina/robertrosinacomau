@@ -1,48 +1,50 @@
-ROBERT ROSINA — ACOUSTIC MUSIC BOOKING WEBSITE
-===============================================
+ROBERT ROSINA — COMPACT BOOKING WEBSITE
+=======================================
 
-The site contains a single client-facing booking page, in a warm parchment/ivory
-colour palette, featuring your photograph, biography, video space, rates,
-contact details and all 85 songs divided into Upbeat Songs and Ballads.
+Single-page booking website. Your photo, biography, Sydney prices, links to
+all 85 song previews, video area, full setlist PDF and contact details.
+Original CNAME and static hosting structure are preserved.
 
-MP3 PLACEHOLDERS FOR ALL 85 SONGS
----------------------------------
-Every song has a dedicated filename under assets/audio/.
-The 85 supplied MP3 files are deliberately silent 0.6-second PLACEHOLDERS.
-They are NOT recordings of any song. Consequently, the public page displays
-"Coming soon" and disables playback until you add a real sample.
-No older MP3 samples have been carried over.
+AUDIO FILES — DIRECT REPLACEMENT
+--------------------------------
+Every song has an MP3 filename under assets/audio/. The website already has
+an ACTIVE 'Listen' button pointing to that filename (no 'Coming soon').
+The 85 provided MP3 files are short SILENT placeholders, not actual samples.
 
-To add a song recording:
-1. Open song-catalogue.csv to find its exact sample_mp3 path.
-2. Replace that MP3 file with your genuine recording (keep the filename).
-3. From the site directory, run: npm run build
-4. Publish the updated dist/ directory as usual.
+1. Record the songs. Export each recording as a regular MP3.
+2. Check 'song-catalogue.csv' to find each exact song MP3 filename.
+3. Copy your new MP3 over the matching placeholder inside assets/audio/.
+4. Upload the files to the same locations on your host.
 
-The build recognises a real MP3 as a file >10 KB and automatically activates
-its Listen button and counts it in the Listen now filter.
-Use MP3 clips of at least 10 KB; normal 20–45-second audio previews easily qualify.
-If uploading directly to your web host instead of building locally, update
-and publish the generated dist/index.html too.
+YOU DO NOT NEED TO REBUILD THE WEBSITE to activate the MP3 controls. File
+URLs are fixed. If your host deploys dist/, place files in dist/assets/audio/
+OR replace files under assets/audio/ and run 'npm run build' to regenerate dist/.
 
-ADD A PERFORMANCE VIDEO
------------------------
-Edit index.html: find id="videoSlot" data-youtube-id="".
-Set data-youtube-id to the 11-character YouTube video ID, then rebuild.
+Important: These are silent placeholder files. Upload your actual recordings
+before sharing the live page as a finished audio demo experience.
 
-PRICING / SITE CONTENT
-----------------------
-Sydney bookings: 1x30min $250, 1x50min $300, 2x50min $450, 3x45min $600.
-Duo, wedding and outside Sydney bookings: quoted separately.
-The original HTML and assets are kept editable. There is no external
-JavaScript framework. The optional heading/body web fonts have sensible
-built-in fallbacks and are not bundled with this archive.
+VIDEO
+-----
+When your YouTube performance video is ready, open index.html, find:
+  id="videoSlot" data-youtube-id=""
+Set data-youtube-id to the 11-character YouTube video ID.
+Then run npm run build and republish dist/index.html.
 
-PUBLISHING
-----------
-For GitHub Pages or similar static hosting, publish dist/ (or build the
-site as part of deployment). CNAME and original redirect pages are retained.
+PDF
+---
+The link 'Full repertoire & sample setlists' points to
+assets/documents/Robert_Rosina_Repertoire_and_Sample_Setlists.pdf
+The PDF includes current Sydney pricing on page 1, followed by event sample
+running orders and your complete repertoire from the earlier brochure.
+
+PRICING
+-------
+1 x 30 minutes $250
+1 x 50 minutes $300
+2 x 50 minutes $450
+3 x 45 minutes $600
+Breaks are included between sets. Weddings, duo and travel quoted separately.
 
 CONTACT
 -------
-0405 113 144  |  robertrosina@outlook.com.au
+0405 113 144 | robertrosina@outlook.com.au

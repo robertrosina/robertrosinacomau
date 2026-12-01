@@ -41,19 +41,12 @@
   const countLabel = document.getElementById('songCount');
   const emptyLabel = document.getElementById('emptySongs');
   let filter = 'all';
-  const readyCount = songRows.filter(row => row.dataset.hasAudio === 'true').length;
-  const readyFilter = document.querySelector('.filter[data-filter="audio"]');
-  if (readyFilter) {
-    readyFilter.hidden = readyCount === 0;
-    const num = readyFilter.querySelector('span');
-    if (num) num.textContent = String(readyCount);
-  }
   const normalise = text => (text || '').toLocaleLowerCase('en-AU').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   function filterSongs() {
     const term = normalise(search?.value.trim());
     let total = 0;
     songRows.forEach(row => {
-      const matchesGroup = filter === 'all' || (filter === 'audio' ? row.dataset.hasAudio === 'true' : row.dataset.genre === filter);
+      const matchesGroup = filter === 'all' || row.dataset.genre === filter;
       const matchesSearch = normalise(row.dataset.search).includes(term);
       row.hidden = !(matchesGroup && matchesSearch);
       if (!row.hidden) total += 1;
@@ -77,7 +70,7 @@
   const audio = document.getElementById('audioPlayer');
   const dockTitle = document.getElementById('dockTitle');
   const dockArtist = document.getElementById('dockArtist');
-  const previews = Array.from(document.querySelectorAll('.preview-button[data-audio]:not(:disabled)'));
+  const previews = Array.from(document.querySelectorAll('.preview-button[data-audio]'));
   let selectedButton = null;
   function syncButtons() {
     previews.forEach(button => {

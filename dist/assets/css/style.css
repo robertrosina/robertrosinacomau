@@ -79,3 +79,112 @@ h2 {font-size:clamp(2.5rem,4.45vw,4.4rem)}
 .song-legend {max-width:480px;text-align:right}
 @media (max-width:790px) { .nav-links {background:#f1e9dc; border-color:#d3c5b1;}.song-legend {text-align:left;} }
 @media (max-width:450px) {.preview-pending {font-size:10px;padding:6px 8px}.hero h1 {font-size:3.35rem}}
+
+
+/* Compact booking-page redesign: information forward, warm editorial style */
+html {scroll-padding-top:85px}
+body {background:#f2e9dc}
+.site-header {height:66px;background:#efe6d9;border-color:#d9cab7}
+.nav-inner {height:66px}
+.nav-contact {padding:10px 17px}
+.compact-hero {background:#263630;color:#f9eddf;padding:30px 0 22px}
+.intro-layout {display:grid;grid-template-columns:minmax(0, .89fr) minmax(0, 1.2fr);gap:31px;align-items:center}
+.intro-photo {height:358px;overflow:hidden;border-radius:7px;background:#18251f}
+.intro-photo img {width:100%;height:100%;object-fit:cover;object-position:16% 50%;display:block}
+.intro-copy {padding:4px 0}
+.intro-copy .eyebrow {font-size:10px;margin-bottom:11px;color:#e6c49f;letter-spacing:.16em}
+.intro-copy h1 {font-family:'Fraunces','Palatino Linotype',Georgia,serif;font-size:clamp(2.4rem,4.1vw,3.85rem);line-height:1.12;letter-spacing:-.04em;font-weight:600;margin:0 0 13px;max-width:none;color:#fff3e8}
+.intro-lead {font-size:16.5px;line-height:1.54;font-weight:600;margin:0 0 12px;max-width:590px;color:#f5e9d9}
+.intro-summary {font-size:14px;line-height:1.58;margin:0 0 14px;color:#d8ddd1;max-width:575px}
+.intro-details {display:flex;flex-wrap:wrap;align-items:center;gap:6px 17px;margin:0 0 18px;color:#dfb98b;font-size:10px;font-weight:800;letter-spacing:.075em;text-transform:uppercase}
+.intro-details span {white-space:nowrap}
+.intro-actions {display:flex;gap:10px;flex-wrap:wrap}
+.intro-actions .btn {padding:12px 17px;font-size:12px}
+.intro-btn-alt {background:transparent;border:1px solid #657a69;color:#faeee0}
+.intro-btn-alt:hover {border-color:#e4c19b;color:#fff}
+.pricing-compact {margin-top:21px;padding:18px 20px 10px;display:grid;grid-template-columns:160px minmax(0,1fr);gap:10px 22px;background:#f2e7d6;color:#2e3931;border-radius:7px;border:1px solid #d3baa0}
+.pricing-title {display:flex;flex-direction:column;justify-content:center;gap:4px}
+.pricing-title strong {font-family:'Fraunces',Georgia,serif;font-size:18px}
+.pricing-title span {font-size:11px;color:#647166}
+.pricing-options {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rate {padding:10px 12px;background:#fbf4e8;border:1px solid #ded2bf;border-radius:5px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.rate span {font-size:11px;font-weight:700;color:#5d685c;white-space:nowrap}
+.rate strong {font-size:19px;letter-spacing:-.025em;color:#24382c}
+.pricing-note {grid-column:1/-1;border-top:1px solid #dfd1c0;padding:9px 0 0;margin:0;color:#6a6b62;font-size:11px;line-height:1.4}
+.media-strip {padding:26px 0;background:#e6d9c8}
+.media-strip-grid {display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.video-card {background:#22332e;border-radius:8px;overflow:hidden;min-height:238px}
+.media-card-head {display:flex;justify-content:space-between;padding:13px 19px 0;color:#dfbc92;font-size:10px;letter-spacing:.12em;font-weight:800}
+.video-card .video-slot {min-height:0;aspect-ratio:auto;height:205px;border-radius:0;background:#22332e}
+.video-card .video-slot:before {background:linear-gradient(135deg,#23392f,#1c2824)}
+.video-card .video-icon {width:48px;height:48px;margin:2px auto 10px;border-color:#738577}
+.video-card .video-icon svg {width:22px;height:22px}
+.video-card .video-placeholder {padding:15px;z-index:1}
+.video-card .video-placeholder h3 {font-size:24px;font-weight:500;margin:0 0 5px;color:#f8efe3}
+.video-card .video-placeholder p {font-size:12px;color:#c4cfc1}
+.guide-card {border:1px solid #d2c2ae;border-radius:8px;background:#f3e9dc;padding:25px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.guide-card .eyebrow {margin-bottom:6px;font-size:10px}
+.guide-card h2 {font-family:'Fraunces',Georgia,serif;font-size:clamp(25px,2.5vw,34px);line-height:1.2;margin:0 0 9px;font-weight:600}
+.guide-card p:not(.eyebrow) {font-size:13px;line-height:1.55;margin:0 0 14px;color:#576155;max-width:500px}
+.guide-card .btn {padding:11px 15px;font-size:12px}
+.guide-extra {margin-top:9px;font-size:11px;color:#798070}
+.repertoire-section {padding:45px 0 62px;background:#f3ebdf}
+.catalogue-heading {display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:17px}
+.catalogue-heading .eyebrow {margin-bottom:6px;font-size:10px}
+.catalogue-heading h2 {font-family:'Fraunces',Georgia,serif;font-size:clamp(30px,3vw,42px);line-height:1.15;margin:0}
+.catalogue-pdf-link {font-size:12px;text-decoration:none;color:#5a694f;font-weight:800;border-bottom:1px solid #ac9075;padding-bottom:5px}
+.catalogue-pdf-link:hover {color:#946a42}
+.repertoire-tools {padding:11px 14px;background:#e8dccb}
+.songs-summary {margin:14px 0 20px}
+.song-grid {column-gap:32px}
+.song-row {min-height:59px;padding:8px 0;gap:11px}
+.song-info strong {font-size:13px;line-height:1.22}
+.song-info small {font-size:11px;margin-top:3px}
+.preview-button {font-size:11px;padding:6px 10px;background:#e5ceb0;color:#553f28;border-color:#cbb08d}
+.preview-button:hover,.preview-button.playing {background:#d8b68b}
+.song-heading {margin:24px 0 7px}
+.song-heading h3 {font-size:26px}
+.song-legend {font-size:11px}
+.contact-section {padding:48px 0}
+.contact-section h2 {font-size:clamp(2rem,3.3vw,3.2rem)}
+.footer {padding:16px 0}
+@media (max-width:1100px) {
+  .intro-layout {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+  .intro-photo {height:355px}
+  .pricing-compact {grid-template-columns:1fr;gap:10px}
+  .pricing-title {flex-direction:row;align-items:baseline;gap:12px}
+}
+@media (max-width:790px) {
+  .compact-hero {padding:14px 0 18px}
+  .intro-layout {grid-template-columns:1fr;gap:16px}
+  .intro-photo {height:235px}
+  .intro-photo img {object-position:18% 42%}
+  .intro-copy h1 {font-size:37px}
+  .intro-lead {font-size:15px}
+  .intro-summary {font-size:13px}
+  .intro-details {margin-bottom:14px}
+  .pricing-compact {margin-top:19px;padding:13px}
+  .pricing-options {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .media-strip-grid {grid-template-columns:1fr;gap:13px}
+  .media-strip {padding:20px 0}
+  .video-card {min-height:210px}
+  .video-card .video-slot {height:170px}
+  .guide-card {padding:22px}
+  .repertoire-section {padding:36px 0 50px}
+  .catalogue-heading {align-items:start;flex-direction:column}
+}
+@media (max-width:450px) {
+  .compact-hero {padding-top:10px}
+  .intro-photo {height:190px}
+  .intro-copy h1 {font-size:34px}
+  .intro-actions {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .intro-actions .btn {font-size:11px;padding:12px 8px}
+  .rate {padding:9px 10px}
+  .rate span {font-size:10px}
+  .rate strong {font-size:18px}
+  .pricing-title strong {font-size:17px}
+  .catalogue-pdf-link {font-size:12px}
+  .song-row {gap:8px;min-height:57px}
+  .song-number {width:21px}
+  .preview-button {font-size:10px}
+}
