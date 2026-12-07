@@ -7,4 +7,4 @@ mkdirSync(dest, {recursive:true});
 for (const entry of ['index.html','contact.html','repertoire.html','favicon.ico','CNAME','assets']) {
   cpSync(path.join(root,entry),path.join(dest,entry),{recursive:true});
 }
-console.log('Built website with 85 direct MP3 links and downloadable PDF.');
+console.log('Built website with recorded song previews and downloadable PDF.');

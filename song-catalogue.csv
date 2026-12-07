@@ -1,14 +1,14 @@
 ﻿section,song,artist,sample_mp3,status
-upbeat,3AM,Matchbox Twenty,assets/audio/3am.mp3,placeholder
-upbeat,7 Days,Craig David,assets/audio/7-days.mp3,placeholder
-upbeat,Beat It,Michael Jackson,assets/audio/beat-it.mp3,placeholder
-upbeat,Boulevard of Broken Dreams,Green Day,assets/audio/boulevard-of-broken-dreams.mp3,placeholder
-upbeat,Breakeven,The Script,assets/audio/breakeven.mp3,placeholder
-upbeat,Counting Stars,OneRepublic,assets/audio/counting-stars.mp3,placeholder
-upbeat,Cry Me a River,Justin Timberlake,assets/audio/cry-me-a-river.mp3,placeholder
-upbeat,Drops of Jupiter,Train,assets/audio/drops-of-jupiter.mp3,placeholder
-upbeat,Here's a Health to the Company,Traditional / folk,assets/audio/here-s-a-health-to-the-company.mp3,placeholder
-upbeat,How Deep Is Your Love,Bee Gees,assets/audio/how-deep-is-your-love.mp3,placeholder
+upbeat,3AM,Matchbox Twenty,assets/audio/3am.mp3,available
+upbeat,7 Days,Craig David,assets/audio/7-days.mp3,available
+upbeat,Beat It,Michael Jackson,assets/audio/beat-it.mp3,available
+upbeat,Boulevard of Broken Dreams,Green Day,assets/audio/boulevard-of-broken-dreams.mp3,available
+upbeat,Breakeven,The Script,assets/audio/breakeven.mp3,available
+upbeat,Counting Stars,OneRepublic,assets/audio/counting-stars.mp3,available
+upbeat,Cry Me a River,Justin Timberlake,assets/audio/cry-me-a-river.mp3,available
+upbeat,Drops of Jupiter,Train,assets/audio/drops-of-jupiter.mp3,available
+upbeat,Here's a Health to the Company,Traditional / folk,assets/audio/here-s-a-health-to-the-company.mp3,available
+upbeat,How Deep Is Your Love,Bee Gees,assets/audio/how-deep-is-your-love.mp3,available
 upbeat,I Wanna Dance with Somebody,Whitney Houston,assets/audio/i-wanna-dance-with-somebody.mp3,placeholder
 upbeat,I Want to Hold Your Hand,The Beatles,assets/audio/i-want-to-hold-your-hand.mp3,placeholder
 upbeat,I'll Be There,The Jackson 5,assets/audio/i-ll-be-there.mp3,placeholder

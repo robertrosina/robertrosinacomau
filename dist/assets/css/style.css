@@ -239,3 +239,8 @@ body {background:#f2e9dc}
   .intro-copy .hero-wordmark small {font-size:9px;letter-spacing:.27em}
   .intro-copy .intro-details {gap:5px 11px;font-size:9px}
 }
+
+/* Full-width pricing after removal of performance video. */
+.media-strip-grid { grid-template-columns:minmax(0,1fr); }
+.pricing-media-card .pricing-options { grid-template-columns:repeat(4,minmax(0,1fr)); }
+@media (max-width:790px) { .pricing-media-card .pricing-options { grid-template-columns:repeat(2,minmax(0,1fr)); } }

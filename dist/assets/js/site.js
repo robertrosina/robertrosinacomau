@@ -19,22 +19,6 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
   document.addEventListener('click', e => { if (nav && !nav.contains(e.target) && !menuButton?.contains(e.target)) closeMenu(); });
 
-  // VIDEO: Set data-youtube-id on #videoSlot in index.html to the 11-character YouTube ID.
-  // Until a valid ID is provided, the video area remains a clearly labelled placeholder.
-  const videoSlot = document.getElementById('videoSlot');
-  const youtubeId = videoSlot?.dataset.youtubeId?.trim();
-  if (videoSlot && youtubeId && /^[A-Za-z0-9_-]{11}$/.test(youtubeId)) {
-    videoSlot.replaceChildren();
-    const iframe = document.createElement('iframe');
-    iframe.src = `https://www.youtube-nocookie.com/embed/${youtubeId}`;
-    iframe.title = 'Robert Rosina live performance video';
-    iframe.loading = 'lazy';
-    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-    iframe.allowFullscreen = true;
-    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-    videoSlot.appendChild(iframe);
-  }
-
   const search = document.getElementById('songSearch');
   const filterButtons = Array.from(document.querySelectorAll('.filter'));
   const songRows = Array.from(document.querySelectorAll('.song-row'));
