@@ -29,6 +29,27 @@
   .booking-contact-link strong { display: block; font-size: 18px; line-height: 1.35; }
   @media (max-width: 720px) { .booking-contact { padding: 36px 0 40px; } .booking-contact-grid { grid-template-columns: 1fr; gap: 24px; } .booking-contact-link strong { font-size: 16px; } }
   @media (prefers-reduced-motion: reduce) { html {scroll-behavior:auto;} }
+  /* Compact, full-width booking prices. Keep this override in the HTML. */
+  .media-strip { padding: 16px 0; }
+  .media-strip-grid { grid-template-columns: minmax(0, 1fr); }
+  #packages.pricing-media-card { padding: 16px 20px 12px; gap: 10px; }
+  #packages .pricing-options { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; flex: none; }
+  #packages .rate { min-height: 0; padding: 10px 12px; gap: 5px; }
+  #packages .pricing-note { padding-top: 7px; }
+  @media (max-width: 790px) {
+    #packages.pricing-media-card { padding: 12px 14px 10px; gap: 8px; }
+    #packages .rate { padding: 8px 9px; }
+    #packages .rate span { font-size: 11px; }
+    #packages .rate strong { font-size: 23px; }
+  }
+  @media (max-width: 520px) {
+    #packages .pricing-options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+    #packages .rate { flex-direction: row; align-items: center; justify-content: space-between; gap: 5px; padding: 8px; }
+    #packages .rate strong { font-size: 20px; }
+  }
+  @media (max-width: 340px) {
+    #packages .rate { flex-direction: column; align-items: flex-start; }
+  }
 </style></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
