@@ -50,6 +50,26 @@
   @media (max-width: 340px) {
     #packages .rate { flex-direction: column; align-items: flex-start; }
   }
+
+  /* Compact playlist controls, matching the existing audio dock. */
+  .audio-dock {max-width: 960px; gap: 12px;}
+  .audio-dock-info {min-width: 115px; max-width: 230px;}
+  .dock-transport {display:flex; align-items:center; gap:5px; flex:none;}
+  .dock-skip {display:grid; place-items:center; width:32px; height:32px; border:1px solid #748579; background:transparent; color:#f7f0e6; border-radius:6px; padding:6px; cursor:pointer;}
+  .dock-skip svg {width:17px; height:17px;}
+  .dock-skip:hover:not(:disabled) {background:#40564a;}
+  .dock-skip:disabled {opacity:.38;cursor:default;}
+  .dock-continuous {display:flex; align-items:center; gap:5px; font-size:11px; color:#e2e6dd; white-space:nowrap; cursor:pointer; margin-left:4px;}
+  .dock-continuous input {accent-color:#dbb989; width:15px; height:15px; margin:0;}
+  .dock-skip:focus-visible,.dock-continuous input:focus-visible {outline:2px solid #dbb989; outline-offset:2px;}
+  @media (max-width:680px) {
+    .audio-dock {flex-wrap:wrap; gap:8px; padding:10px 12px;}
+    .audio-dock-info {flex:1; max-width:none; min-width:0; order:0;}
+    .dock-transport {order:1;}
+    .dock-close {order:2;}
+    .audio-dock audio {width:100%; flex-basis:100%; order:3;}
+  }
+  @media (max-width:360px) {.dock-skip {width:28px;height:30px;} .dock-transport {gap:3px;} .dock-continuous {font-size:10px;margin-left:1px;} .audio-dock-info strong {font-size:12px;}}
 </style></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -193,7 +213,134 @@
 </div>
 </section></main>
 <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Robert Rosina</span><span>Live acoustic music · Sydney, NSW</span><a href="#top">Back to top ↑</a></div></footer>
-<div aria-live="polite" class="audio-dock" hidden="" id="audioDock"><div class="audio-dock-info"><span class="dock-label">NOW PLAYING · SHORT PREVIEW</span><strong id="dockTitle">Song title</strong><span id="dockArtist"></span></div><audio controls="" id="audioPlayer" preload="none">Your browser does not support audio.</audio><button aria-label="Close audio player" class="dock-close" id="dockClose" type="button">×</button></div>
-<script defer="" src="assets/js/site.js"></script>
+<div aria-live="polite" class="audio-dock" hidden="" id="audioDock"><div class="audio-dock-info"><span class="dock-label">NOW PLAYING · SHORT PREVIEW</span><strong id="dockTitle">Song title</strong><span id="dockArtist"></span></div><audio controls="" id="audioPlayer" preload="none">Your browser does not support audio.</audio><div class="dock-transport" aria-label="Playlist controls">
+<button aria-label="Previous recording" title="Previous recording" class="dock-skip" id="dockPrevious" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5l-10 7 10 7z" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+<button aria-label="Next recording" title="Next recording" class="dock-skip" id="dockNext" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5l10 7-10 7z" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+<label class="dock-continuous"><input type="checkbox" id="dockContinuous" checked/><span>Continuous</span></label>
+</div><button aria-label="Close audio player" class="dock-close" id="dockClose" type="button">×</button></div>
+<script>
+(() => {
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  const menuButton = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('primaryNav');
+  function closeMenu() {
+    if (!menuButton || !nav) return;
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Open menu');
+  }
+  menuButton?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  document.addEventListener('click', e => { if (nav && !nav.contains(e.target) && !menuButton?.contains(e.target)) closeMenu(); });
+
+  const search = document.getElementById('songSearch');
+  const filterButtons = Array.from(document.querySelectorAll('.filter'));
+  const songRows = Array.from(document.querySelectorAll('.song-row'));
+  const countLabel = document.getElementById('songCount');
+  const emptyLabel = document.getElementById('emptySongs');
+  let filter = 'all';
+  const normalise = text => (text || '').toLocaleLowerCase('en-AU').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function filterSongs() {
+    const term = normalise(search?.value.trim());
+    let total = 0;
+    songRows.forEach(row => {
+      const matchesGroup = filter === 'all' || row.dataset.genre === filter;
+      const matchesSearch = normalise(row.dataset.search).includes(term);
+      row.hidden = !(matchesGroup && matchesSearch);
+      if (!row.hidden) total += 1;
+    });
+    document.querySelectorAll('[data-section]').forEach(section => {
+      const hasVisible = !!section.querySelector('.song-row:not([hidden])');
+      section.hidden = !hasVisible;
+    });
+    if (countLabel) countLabel.textContent = total === 1 ? 'Showing 1 song' : `Showing ${total} songs`;
+    if (emptyLabel) emptyLabel.hidden = total > 0;
+  }
+  search?.addEventListener('input', filterSongs);
+  filterButtons.forEach(button => button.addEventListener('click', () => {
+    filter = button.dataset.filter;
+    filterButtons.forEach(btn => { const selected = btn === button; btn.classList.toggle('active', selected); btn.setAttribute('aria-pressed', String(selected)); });
+    filterSongs();
+  }));
+  filterSongs();
+
+  const dock = document.getElementById('audioDock');
+  const audio = document.getElementById('audioPlayer');
+  const dockTitle = document.getElementById('dockTitle');
+  const dockArtist = document.getElementById('dockArtist');
+  const previous = document.getElementById('dockPrevious');
+  const next = document.getElementById('dockNext');
+  const continuous = document.getElementById('dockContinuous');
+  const previews = Array.from(document.querySelectorAll('.preview-button[data-audio]'))
+    .filter(button => button.closest('.song-row')?.dataset.hasAudio === 'true' && button.dataset.audio);
+  let selectedButton = null;
+  function syncButtons() {
+    const index = previews.indexOf(selectedButton);
+    previous.disabled = index <= 0;
+    next.disabled = index < 0 || index >= previews.length - 1;
+    previews.forEach(button => {
+      const isActive = selectedButton === button && !audio.paused && !audio.ended;
+      button.classList.toggle('playing', isActive);
+      button.setAttribute('aria-label', (isActive ? 'Pause' : 'Play') + ' a short audio sample of ' + button.dataset.title);
+      const label = button.querySelector('span');
+      if (label) label.textContent = isActive ? 'Pause' : 'Listen';
+    });
+  }
+  async function playSample(button) {
+    if (!button) return;
+    if (selectedButton !== button) {
+      audio.pause();
+      selectedButton = button;
+      audio.src = button.dataset.audio;
+      audio.load();
+    } else if (audio.ended) {
+      audio.currentTime = 0;
+    }
+    dockTitle.textContent = button.dataset.title;
+    dockArtist.textContent = button.dataset.artist;
+    dock.hidden = false;
+    syncButtons();
+    try { await audio.play(); } catch (error) { /* native audio controls remain available */ }
+    syncButtons();
+  }
+  function step(offset) {
+    const index = previews.indexOf(selectedButton);
+    if (index < 0) return;
+    const target = previews[index + offset];
+    if (target) void playSample(target);
+  }
+  previews.forEach(button => button.addEventListener('click', () => {
+    if (selectedButton === button && !audio.paused && !audio.ended) {
+      audio.pause();
+      syncButtons();
+    } else {
+      void playSample(button);
+    }
+  }));
+  previous.addEventListener('click', () => step(-1));
+  next.addEventListener('click', () => step(1));
+  ['play','pause'].forEach(event => audio.addEventListener(event, syncButtons));
+  audio.addEventListener('ended', () => {
+    syncButtons();
+    if (continuous.checked && selectedButton && !dock.hidden) step(1);
+  });
+  document.getElementById('dockClose').addEventListener('click', () => {
+    selectedButton = null;
+    audio.pause();
+    audio.removeAttribute('src');
+    audio.load();
+    dock.hidden = true;
+    syncButtons();
+  });
+  syncButtons();
+})();
+</script>
 </body>
 </html>
