@@ -21,7 +21,8 @@
   .booking-contact-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: 44px; align-items: center; }
   .booking-contact .eyebrow { color: #e7bd8a; font-size: 11px; margin: 0 0 10px; letter-spacing: .14em; }
   .booking-contact h2 { color: #fff2e3; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: clamp(1.9rem,3.2vw,2.8rem); line-height: 1.1; margin: 0 0 12px; }
-  .booking-contact-heading p:last-child { margin: 0; max-width: 470px; font-size: 14px; line-height: 1.65; color: #d6d8cf; }
+  .booking-contact-heading p:not(.eyebrow) { margin: 0; max-width: 470px; font-size: 14px; line-height: 1.65; color: #d6d8cf; }
+  .booking-contact-heading .booking-business-details { margin-top: 14px; color: #e7c8a5; }
   .booking-contact-links { display: grid; gap: 10px; }
   .booking-contact-link { display: block; padding: 14px 18px; background: #f3e8d9; color: #263630; border-radius: 6px; text-decoration: none; transition: background .2s ease; overflow-wrap: anywhere; }
   .booking-contact-link:hover, .booking-contact-link:focus-visible { background: #e8c69d; }
@@ -50,6 +51,8 @@
   @media (max-width: 340px) {
     #packages .rate { flex-direction: column; align-items: flex-start; }
   }
+
+  .intro-details span { white-space: normal; }
 
   /* Responsive promotional video. */
   #performance-video { padding: 26px 0 28px; background: #f3e8d9; scroll-margin-top: 78px; }
@@ -85,7 +88,7 @@
 <p class="intro-lead">Live vocals and acoustic guitar with optional drum loops that add rhythm and depth to the music.</p>
 <p class="intro-summary">Upbeat pop and rock for a party atmosphere, relaxed songs and ballads for intimate settings, or a mix to suit your event.</p>
 
-<div class="intro-actions"><a class="btn btn-accent" href="#repertoire">Listen to songs</a><a class="btn intro-btn-alt" href="#contact">Book Now</a></div><div class="intro-details"><span>20+ years performing</span><span>Own PA equipment</span><span>85-song repertoire</span></div>
+<div class="intro-actions"><a class="btn btn-accent" href="#repertoire">Listen to songs</a><a class="btn intro-btn-alt" href="#contact">Book Now</a></div><div class="intro-details"><span>20+ years performing</span><span>Own PA equipment</span><span>85-song repertoire</span><span>Public liability insurance up to $30 million</span><span>Sole trader · ABN 80 523 410 407</span></div>
 </div>
 </div>
 </section><section aria-labelledby="showreel-title" id="performance-video">
@@ -211,6 +214,7 @@
 <p class="eyebrow">BOOKING ENQUIRIES</p>
 <h2 id="booking-contact-heading">Enquire about a date</h2>
 <p>For availability, event bookings, wedding packages or duo performances, get in touch directly.</p>
+<p class="booking-business-details"><strong>Sole trader · ABN 80 523 410 407</strong><br/>Public liability insurance up to $30 million</p>
 </div>
 <div class="booking-contact-links">
 <a class="booking-contact-link" href="tel:+61405113144"><span>CALL ROBERT</span><strong>0405 113 144</strong></a>
@@ -218,7 +222,7 @@
 </div>
 </div>
 </section></main>
-<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Robert Rosina</span><span>Live acoustic music · Sydney, NSW</span><a href="#top">Back to top ↑</a></div></footer>
+<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Robert Rosina</span><span>Live acoustic music · Sydney, NSW · ABN 80 523 410 407</span><a href="#top">Back to top ↑</a></div></footer>
 <div aria-live="polite" class="audio-dock" hidden="" id="audioDock"><div class="audio-dock-info"><span class="dock-label">NOW PLAYING · SHORT PREVIEW</span><strong id="dockTitle">Song title</strong><span id="dockArtist"></span></div><audio controls="" id="audioPlayer" preload="none">Your browser does not support audio.</audio><button aria-label="Close audio player" class="dock-close" id="dockClose" type="button">×</button></div>
 <script defer="" src="assets/js/site.js"></script>
 </body>
