@@ -51,32 +51,26 @@
     #packages .rate { flex-direction: column; align-items: flex-start; }
   }
 
-  /* Compact playlist controls, matching the existing audio dock. */
-  .audio-dock {max-width: 960px; gap: 12px;}
-  .audio-dock-info {min-width: 115px; max-width: 230px;}
-  .dock-transport {display:flex; align-items:center; gap:5px; flex:none;}
-  .dock-skip {display:grid; place-items:center; width:32px; height:32px; border:1px solid #748579; background:transparent; color:#f7f0e6; border-radius:6px; padding:6px; cursor:pointer;}
-  .dock-skip svg {width:17px; height:17px;}
-  .dock-skip:hover:not(:disabled) {background:#40564a;}
-  .dock-skip:disabled {opacity:.38;cursor:default;}
-  .dock-continuous {display:flex; align-items:center; gap:5px; font-size:11px; color:#e2e6dd; white-space:nowrap; cursor:pointer; margin-left:4px;}
-  .dock-continuous input {accent-color:#dbb989; width:15px; height:15px; margin:0;}
-  .dock-skip:focus-visible,.dock-continuous input:focus-visible {outline:2px solid #dbb989; outline-offset:2px;}
-  @media (max-width:680px) {
-    .audio-dock {flex-wrap:wrap; gap:8px; padding:10px 12px;}
-    .audio-dock-info {flex:1; max-width:none; min-width:0; order:0;}
-    .dock-transport {order:1;}
-    .dock-close {order:2;}
-    .audio-dock audio {width:100%; flex-basis:100%; order:3;}
+  /* Responsive promotional video. */
+  #performance-video { padding: 26px 0 28px; background: #f3e8d9; scroll-margin-top: 78px; }
+  .showreel-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 30px; align-items: center; }
+  .showreel-copy .eyebrow { margin: 0 0 8px; }
+  .showreel-copy h2 { font-family: 'Fraunces', Georgia, serif; font-size: clamp(26px, 3.2vw, 42px); margin: 0 0 10px; }
+  .showreel-copy p:not(.eyebrow) { margin: 0 0 14px; font-size: 14px; color: #48534b; }
+  .showreel-link { font-size: 13px; font-weight: 700; text-underline-offset: 3px; }
+  .showreel-player { aspect-ratio: 16 / 9; background: #263630; border-radius: 8px; overflow: hidden; }
+  .showreel-player iframe { display: block; width: 100%; height: 100%; border: 0; }
+  @media (max-width: 720px) {
+    #performance-video { padding: 22px 0; }
+    .showreel-layout { grid-template-columns: minmax(0, 1fr); gap: 15px; }
   }
-  @media (max-width:360px) {.dock-skip {width:28px;height:30px;} .dock-transport {gap:3px;} .dock-continuous {font-size:10px;margin-left:1px;} .audio-dock-info strong {font-size:12px;}}
 </style></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="top">
 <div class="nav-inner">
 <a aria-label="Robert Rosina, home" class="wordmark" href="#top">ROBERT <span>ROSINA</span><small>LIVE ACOUSTIC MUSIC</small></a>
-<nav aria-label="Main navigation" class="nav-links" id="primaryNav"><a href="#packages">Pricing</a><a href="#repertoire">Songs &amp; samples</a></nav>
+<nav aria-label="Main navigation" class="nav-links" id="primaryNav"><a href="#performance-video">Video</a><a href="#packages">Pricing</a><a href="#repertoire">Songs &amp; samples</a></nav>
 <a class="nav-contact" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
 <button aria-controls="primaryNav" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button"><span></span><span></span><span></span></button>
 </div>
@@ -92,6 +86,18 @@
 <p class="intro-summary">Upbeat pop and rock for a party atmosphere, relaxed songs and ballads for intimate settings, or a mix to suit your event.</p>
 
 <div class="intro-actions"><a class="btn btn-accent" href="#repertoire">Listen to songs</a><a class="btn intro-btn-alt" href="#contact">Book Now</a></div><div class="intro-details"><span>20+ years performing</span><span>Own PA equipment</span><span>85-song repertoire</span></div>
+</div>
+</div>
+</section><section aria-labelledby="showreel-title" id="performance-video">
+<div class="wrap showreel-layout">
+<div class="showreel-copy">
+<p class="eyebrow">WATCH &amp; LISTEN</p>
+<h2 id="showreel-title">Performance video</h2>
+<p>A video showcase of Robert's acoustic music.</p>
+<a class="showreel-link" href="https://youtu.be/bZAro_2_oz4" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+</div>
+<div class="showreel-player">
+<iframe src="https://www.youtube-nocookie.com/embed/bZAro_2_oz4" title="Robert Rosina – Performance video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 </div>
 </section><section aria-label="Sydney booking prices" class="media-strip">
@@ -153,10 +159,10 @@
 <li class="song-row" data-genre="upbeat" data-has-audio="false" data-search="you know my name chris cornell"><span class="song-number">39</span><div class="song-info"><strong>You Know My Name</strong><small>Chris Cornell</small></div></li>
 <li class="song-row" data-genre="upbeat" data-has-audio="false" data-search="your body is a wonderland john mayer"><span class="song-number">40</span><div class="song-info"><strong>Your Body Is a Wonderland</strong><small>John Mayer</small></div></li>
 <li class="song-row" data-genre="upbeat" data-has-audio="false" data-search="zombie the cranberries"><span class="song-number">41</span><div class="song-info"><strong>Zombie</strong><small>The Cranberries</small></div></li></ol></section>
-<section aria-labelledby="ballads-title" class="song-section" data-section="ballads" id="balladsSection"><div class="song-heading"><div><span class="heading-index">02</span><h3 id="ballads-title">Ballads</h3></div><span>44 SONGS</span></div><ol class="song-grid"><li class="song-row" data-genre="ballads" data-has-audio="true" data-search="(everything i do) i do it for you bryan adams"><span class="song-number">01</span><div class="song-info"><strong>(Everything I Do) I Do It for You</strong><small>Bryan Adams</small></div><button aria-label="Play an audio sample of (Everything I Do) I Do It for You" class="preview-button" data-artist="Bryan Adams" data-audio="assets/audio/everything-i-do-i-do-it-for-you.mp3" data-title="(Everything I Do) I Do It for You" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z" fill="currentColor"></path></svg><span>Listen</span></button></li>
-<li class="song-row" data-genre="ballads" data-has-audio="true" data-search="6, 8, 12 brian mcknight"><span class="song-number">02</span><div class="song-info"><strong>6, 8, 12</strong><small>Brian McKnight</small></div><button aria-label="Play an audio sample of 6, 8, 12" class="preview-button" data-artist="Brian McKnight" data-audio="assets/audio/6-8-12.mp3" data-title="6, 8, 12" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z" fill="currentColor"></path></svg><span>Listen</span></button></li>
-<li class="song-row" data-genre="ballads" data-has-audio="true" data-search="a song for you donny hathaway"><span class="song-number">03</span><div class="song-info"><strong>A Song for You</strong><small>Donny Hathaway</small></div><button aria-label="Play an audio sample of A Song for You" class="preview-button" data-artist="Donny Hathaway" data-audio="assets/audio/a-song-for-you.mp3" data-title="A Song for You" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z" fill="currentColor"></path></svg><span>Listen</span></button></li>
-<li class="song-row" data-genre="ballads" data-has-audio="true" data-search="against all odds phil collins"><span class="song-number">04</span><div class="song-info"><strong>Against All Odds</strong><small>Phil Collins</small></div><button aria-label="Play an audio sample of Against All Odds" class="preview-button" data-artist="Phil Collins" data-audio="assets/audio/against-all-odds.mp3" data-title="Against All Odds" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z" fill="currentColor"></path></svg><span>Listen</span></button></li>
+<section aria-labelledby="ballads-title" class="song-section" data-section="ballads" id="balladsSection"><div class="song-heading"><div><span class="heading-index">02</span><h3 id="ballads-title">Ballads</h3></div><span>44 SONGS</span></div><ol class="song-grid"><li class="song-row" data-genre="ballads" data-has-audio="false" data-search="(everything i do) i do it for you bryan adams"><span class="song-number">01</span><div class="song-info"><strong>(Everything I Do) I Do It for You</strong><small>Bryan Adams</small></div></li>
+<li class="song-row" data-genre="ballads" data-has-audio="false" data-search="6, 8, 12 brian mcknight"><span class="song-number">02</span><div class="song-info"><strong>6, 8, 12</strong><small>Brian McKnight</small></div></li>
+<li class="song-row" data-genre="ballads" data-has-audio="false" data-search="a song for you donny hathaway"><span class="song-number">03</span><div class="song-info"><strong>A Song for You</strong><small>Donny Hathaway</small></div></li>
+<li class="song-row" data-genre="ballads" data-has-audio="false" data-search="against all odds phil collins"><span class="song-number">04</span><div class="song-info"><strong>Against All Odds</strong><small>Phil Collins</small></div></li>
 <li class="song-row" data-genre="ballads" data-has-audio="false" data-search="all my life k-ci &amp; jojo"><span class="song-number">05</span><div class="song-info"><strong>All My Life</strong><small>K-Ci &amp; JoJo</small></div></li>
 <li class="song-row" data-genre="ballads" data-has-audio="false" data-search="all of me john legend"><span class="song-number">06</span><div class="song-info"><strong>All of Me</strong><small>John Legend</small></div></li>
 <li class="song-row" data-genre="ballads" data-has-audio="false" data-search="angel of mine monica"><span class="song-number">07</span><div class="song-info"><strong>Angel of Mine</strong><small>Monica</small></div></li>
@@ -213,134 +219,7 @@
 </div>
 </section></main>
 <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Robert Rosina</span><span>Live acoustic music · Sydney, NSW</span><a href="#top">Back to top ↑</a></div></footer>
-<div aria-live="polite" class="audio-dock" hidden="" id="audioDock"><div class="audio-dock-info"><span class="dock-label">NOW PLAYING · SHORT PREVIEW</span><strong id="dockTitle">Song title</strong><span id="dockArtist"></span></div><audio controls="" id="audioPlayer" preload="none">Your browser does not support audio.</audio><div class="dock-transport" aria-label="Playlist controls">
-<button aria-label="Previous recording" title="Previous recording" class="dock-skip" id="dockPrevious" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 5l-10 7 10 7z" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
-<button aria-label="Next recording" title="Next recording" class="dock-skip" id="dockNext" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 5l10 7-10 7z" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
-<label class="dock-continuous"><input type="checkbox" id="dockContinuous" checked/><span>Continuous</span></label>
-</div><button aria-label="Close audio player" class="dock-close" id="dockClose" type="button">×</button></div>
-<script>
-(() => {
-  const year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
-
-  const menuButton = document.querySelector('.menu-toggle');
-  const nav = document.getElementById('primaryNav');
-  function closeMenu() {
-    if (!menuButton || !nav) return;
-    nav.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Open menu');
-  }
-  menuButton?.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(open));
-    menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  nav?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
-  document.addEventListener('click', e => { if (nav && !nav.contains(e.target) && !menuButton?.contains(e.target)) closeMenu(); });
-
-  const search = document.getElementById('songSearch');
-  const filterButtons = Array.from(document.querySelectorAll('.filter'));
-  const songRows = Array.from(document.querySelectorAll('.song-row'));
-  const countLabel = document.getElementById('songCount');
-  const emptyLabel = document.getElementById('emptySongs');
-  let filter = 'all';
-  const normalise = text => (text || '').toLocaleLowerCase('en-AU').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  function filterSongs() {
-    const term = normalise(search?.value.trim());
-    let total = 0;
-    songRows.forEach(row => {
-      const matchesGroup = filter === 'all' || row.dataset.genre === filter;
-      const matchesSearch = normalise(row.dataset.search).includes(term);
-      row.hidden = !(matchesGroup && matchesSearch);
-      if (!row.hidden) total += 1;
-    });
-    document.querySelectorAll('[data-section]').forEach(section => {
-      const hasVisible = !!section.querySelector('.song-row:not([hidden])');
-      section.hidden = !hasVisible;
-    });
-    if (countLabel) countLabel.textContent = total === 1 ? 'Showing 1 song' : `Showing ${total} songs`;
-    if (emptyLabel) emptyLabel.hidden = total > 0;
-  }
-  search?.addEventListener('input', filterSongs);
-  filterButtons.forEach(button => button.addEventListener('click', () => {
-    filter = button.dataset.filter;
-    filterButtons.forEach(btn => { const selected = btn === button; btn.classList.toggle('active', selected); btn.setAttribute('aria-pressed', String(selected)); });
-    filterSongs();
-  }));
-  filterSongs();
-
-  const dock = document.getElementById('audioDock');
-  const audio = document.getElementById('audioPlayer');
-  const dockTitle = document.getElementById('dockTitle');
-  const dockArtist = document.getElementById('dockArtist');
-  const previous = document.getElementById('dockPrevious');
-  const next = document.getElementById('dockNext');
-  const continuous = document.getElementById('dockContinuous');
-  const previews = Array.from(document.querySelectorAll('.preview-button[data-audio]'))
-    .filter(button => button.closest('.song-row')?.dataset.hasAudio === 'true' && button.dataset.audio);
-  let selectedButton = null;
-  function syncButtons() {
-    const index = previews.indexOf(selectedButton);
-    previous.disabled = index <= 0;
-    next.disabled = index < 0 || index >= previews.length - 1;
-    previews.forEach(button => {
-      const isActive = selectedButton === button && !audio.paused && !audio.ended;
-      button.classList.toggle('playing', isActive);
-      button.setAttribute('aria-label', (isActive ? 'Pause' : 'Play') + ' a short audio sample of ' + button.dataset.title);
-      const label = button.querySelector('span');
-      if (label) label.textContent = isActive ? 'Pause' : 'Listen';
-    });
-  }
-  async function playSample(button) {
-    if (!button) return;
-    if (selectedButton !== button) {
-      audio.pause();
-      selectedButton = button;
-      audio.src = button.dataset.audio;
-      audio.load();
-    } else if (audio.ended) {
-      audio.currentTime = 0;
-    }
-    dockTitle.textContent = button.dataset.title;
-    dockArtist.textContent = button.dataset.artist;
-    dock.hidden = false;
-    syncButtons();
-    try { await audio.play(); } catch (error) { /* native audio controls remain available */ }
-    syncButtons();
-  }
-  function step(offset) {
-    const index = previews.indexOf(selectedButton);
-    if (index < 0) return;
-    const target = previews[index + offset];
-    if (target) void playSample(target);
-  }
-  previews.forEach(button => button.addEventListener('click', () => {
-    if (selectedButton === button && !audio.paused && !audio.ended) {
-      audio.pause();
-      syncButtons();
-    } else {
-      void playSample(button);
-    }
-  }));
-  previous.addEventListener('click', () => step(-1));
-  next.addEventListener('click', () => step(1));
-  ['play','pause'].forEach(event => audio.addEventListener(event, syncButtons));
-  audio.addEventListener('ended', () => {
-    syncButtons();
-    if (continuous.checked && selectedButton && !dock.hidden) step(1);
-  });
-  document.getElementById('dockClose').addEventListener('click', () => {
-    selectedButton = null;
-    audio.pause();
-    audio.removeAttribute('src');
-    audio.load();
-    dock.hidden = true;
-    syncButtons();
-  });
-  syncButtons();
-})();
-</script>
+<div aria-live="polite" class="audio-dock" hidden="" id="audioDock"><div class="audio-dock-info"><span class="dock-label">NOW PLAYING · SHORT PREVIEW</span><strong id="dockTitle">Song title</strong><span id="dockArtist"></span></div><audio controls="" id="audioPlayer" preload="none">Your browser does not support audio.</audio><button aria-label="Close audio player" class="dock-close" id="dockClose" type="button">×</button></div>
+<script defer="" src="assets/js/site.js"></script>
 </body>
 </html>
