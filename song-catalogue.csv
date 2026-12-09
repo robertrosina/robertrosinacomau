@@ -2,85 +2,60 @@
 upbeat,3AM,Matchbox Twenty,assets/audio/3am.mp3,available
 upbeat,7 Days,Craig David,assets/audio/7-days.mp3,available
 upbeat,Beat It,Michael Jackson,assets/audio/beat-it.mp3,available
+upbeat,Better Be Home Soon,Crowded House,assets/audio/better-be-home-soon.mp3,placeholder
+upbeat,Better Man,Pearl Jam,assets/audio/better-man.mp3,placeholder
 upbeat,Boulevard of Broken Dreams,Green Day,assets/audio/boulevard-of-broken-dreams.mp3,available
 upbeat,Breakeven,The Script,assets/audio/breakeven.mp3,available
 upbeat,Counting Stars,OneRepublic,assets/audio/counting-stars.mp3,available
-upbeat,Cry Me a River,Justin Timberlake,assets/audio/cry-me-a-river.mp3,available
+upbeat,Don't Dream It's Over,Crowded House,assets/audio/don-t-dream-it-s-over.mp3,placeholder
 upbeat,Drops of Jupiter,Train,assets/audio/drops-of-jupiter.mp3,available
-upbeat,Here's a Health to the Company,Traditional / folk,assets/audio/here-s-a-health-to-the-company.mp3,available
-upbeat,How Deep Is Your Love,Bee Gees,assets/audio/how-deep-is-your-love.mp3,available
 upbeat,I Wanna Dance with Somebody,Whitney Houston,assets/audio/i-wanna-dance-with-somebody.mp3,placeholder
 upbeat,I Want to Hold Your Hand,The Beatles,assets/audio/i-want-to-hold-your-hand.mp3,placeholder
-upbeat,I'll Be There,The Jackson 5,assets/audio/i-ll-be-there.mp3,placeholder
 upbeat,If You Could Only See,Tonic,assets/audio/if-you-could-only-see.mp3,placeholder
-upbeat,Juice of the Vine,Traditional / folk,assets/audio/juice-of-the-vine.mp3,placeholder
-upbeat,Leave Her Johnny,Traditional / folk,assets/audio/leave-her-johnny.mp3,placeholder
+upbeat,Lightning Crashes,Live,assets/audio/lightning-crashes.mp3,placeholder
 upbeat,Livin' on a Prayer,Bon Jovi,assets/audio/livin-on-a-prayer.mp3,placeholder
 upbeat,Lover Lover,Sonia Dada,assets/audio/lover-lover.mp3,placeholder
-upbeat,My Mother Told Me,Traditional / folk,assets/audio/my-mother-told-me.mp3,placeholder
-upbeat,My Stupid Mouth,John Mayer,assets/audio/my-stupid-mouth.mp3,placeholder
+upbeat,Man in the Mirror,Michael Jackson,assets/audio/man-in-the-mirror.mp3,placeholder
 upbeat,Push,Matchbox Twenty,assets/audio/push.mp3,placeholder
-upbeat,Ragnar the Red,Traditional / folk,assets/audio/ragnar-the-red.mp3,placeholder
-upbeat,Roll Boys Roll,Traditional / folk,assets/audio/roll-boys-roll.mp3,placeholder
-upbeat,Santiana,Traditional / folk,assets/audio/santiana.mp3,placeholder
 upbeat,Señorita,Justin Timberlake,assets/audio/senorita.mp3,placeholder
-upbeat,She Will Be Loved,Maroon 5,assets/audio/she-will-be-loved.mp3,placeholder
 upbeat,Shimmer,Fuel,assets/audio/shimmer.mp3,placeholder
-upbeat,Spanish Ladies,Traditional / folk,assets/audio/spanish-ladies.mp3,placeholder
+upbeat,Stand by Me,Ben E. King,assets/audio/stand-by-me.mp3,placeholder
 upbeat,Stitches,Shawn Mendes,assets/audio/stitches.mp3,placeholder
 upbeat,Summer of '69,Bryan Adams,assets/audio/summer-of-69.mp3,placeholder
-upbeat,The Dornishman's Wife,Traditional / folk,assets/audio/the-dornishman-s-wife.mp3,placeholder
 upbeat,This Love,Maroon 5,assets/audio/this-love.mp3,placeholder
 upbeat,To Be with You,Mr. Big,assets/audio/to-be-with-you.mp3,placeholder
 upbeat,Torn,Natalie Imbruglia,assets/audio/torn.mp3,placeholder
 upbeat,Uptown Girl,Billy Joel,assets/audio/uptown-girl.mp3,placeholder
-upbeat,Wellerman,Traditional / folk,assets/audio/wellerman.mp3,placeholder
 upbeat,Wonderwall,Oasis,assets/audio/wonderwall.mp3,placeholder
 upbeat,You Found Me,The Fray,assets/audio/you-found-me.mp3,placeholder
-upbeat,You Know My Name,Chris Cornell,assets/audio/you-know-my-name.mp3,placeholder
-upbeat,Your Body Is a Wonderland,John Mayer,assets/audio/your-body-is-a-wonderland.mp3,placeholder
 upbeat,Zombie,The Cranberries,assets/audio/zombie.mp3,placeholder
-ballads,(Everything I Do) I Do It for You,Bryan Adams,assets/audio/everything-i-do-i-do-it-for-you.mp3,placeholder
-ballads,"6, 8, 12",Brian McKnight,assets/audio/6-8-12.mp3,placeholder
-ballads,A Song for You,Donny Hathaway,assets/audio/a-song-for-you.mp3,placeholder
-ballads,Against All Odds,Phil Collins,assets/audio/against-all-odds.mp3,placeholder
+ballads,(Everything I Do) I Do It for You,Bryan Adams,assets/audio/everything-i-do-i-do-it-for-you.mp3,available
+ballads,Against All Odds,Phil Collins,assets/audio/against-all-odds.mp3,available
 ballads,All My Life,K-Ci & JoJo,assets/audio/all-my-life.mp3,placeholder
 ballads,All of Me,John Legend,assets/audio/all-of-me.mp3,placeholder
 ballads,Angel of Mine,Monica,assets/audio/angel-of-mine.mp3,placeholder
 ballads,Back at One,Brian McKnight,assets/audio/back-at-one.mp3,placeholder
-ballads,Better Be Home Soon,Crowded House,assets/audio/better-be-home-soon.mp3,placeholder
 ballads,Burn for You,John Farnham,assets/audio/burn-for-you.mp3,placeholder
-ballads,Call Me a Dog,Chris Cornell,assets/audio/call-me-a-dog.mp3,placeholder
-ballads,Can You Help Me,Usher,assets/audio/can-you-help-me.mp3,placeholder
-ballads,Comfortable,John Mayer,assets/audio/comfortable.mp3,placeholder
-ballads,Everglow,Coldplay,assets/audio/everglow.mp3,placeholder
+ballads,Cry Me a River,Justin Timberlake,assets/audio/cry-me-a-river.mp3,available
 ballads,Faithfully,Journey,assets/audio/faithfully.mp3,placeholder
 ballads,Fields of Gold,Eva Cassidy,assets/audio/fields-of-gold.mp3,placeholder
 ballads,Hero,Mariah Carey,assets/audio/hero.mp3,placeholder
 ballads,Hold Me in Your Arms,Southern Sons,assets/audio/hold-me-in-your-arms.mp3,placeholder
+ballads,How Deep Is Your Love,Bee Gees,assets/audio/how-deep-is-your-love.mp3,available
 ballads,Human Nature,Michael Jackson,assets/audio/human-nature.mp3,placeholder
-ballads,I Am the Highway,Chris Cornell,assets/audio/i-am-the-highway.mp3,placeholder
 ballads,I Don't Want to Miss a Thing,Aerosmith,assets/audio/i-don-t-want-to-miss-a-thing.mp3,placeholder
 ballads,I Swear,All-4-One,assets/audio/i-swear.mp3,placeholder
-ballads,Lightning Crashes,Live,assets/audio/lightning-crashes.mp3,placeholder
-ballads,Like a Stone,Chris Cornell,assets/audio/like-a-stone.mp3,placeholder
-ballads,Man in the Mirror,Michael Jackson,assets/audio/man-in-the-mirror.mp3,placeholder
-ballads,No One Else Comes Close,Joe,assets/audio/no-one-else-comes-close.mp3,placeholder
-ballads,Northwest Passage,Traditional / folk,assets/audio/northwest-passage.mp3,placeholder
+ballads,I'll Be There,The Jackson 5,assets/audio/i-ll-be-there.mp3,placeholder
 ballads,Now and Forever,Richard Marx,assets/audio/now-and-forever.mp3,placeholder
 ballads,Ordinary People,John Legend,assets/audio/ordinary-people.mp3,placeholder
 ballads,Over the Rainbow,Eva Cassidy,assets/audio/over-the-rainbow.mp3,placeholder
-ballads,Patience,Chris Cornell,assets/audio/patience.mp3,placeholder
 ballads,Right Here Waiting,Richard Marx,assets/audio/right-here-waiting.mp3,placeholder
-ballads,She's Got a Way,Billy Joel,assets/audio/she-s-got-a-way.mp3,placeholder
-ballads,Stand by Me,Ben E. King,assets/audio/stand-by-me.mp3,placeholder
-ballads,Still,Brian McKnight,assets/audio/still.mp3,placeholder
-ballads,The Freshmen,The Verve Pipe,assets/audio/the-freshmen.mp3,placeholder
-ballads,The Parting Glass,Traditional / folk,assets/audio/the-parting-glass.mp3,placeholder
+ballads,She Will Be Loved,Maroon 5,assets/audio/she-will-be-loved.mp3,placeholder
 ballads,The Power of Love,Céline Dion,assets/audio/the-power-of-love.mp3,placeholder
+ballads,Thinking Out Loud,Ed Sheeran,assets/audio/thinking-out-loud.mp3,placeholder
 ballads,This I Promise You,Richard Marx,assets/audio/this-i-promise-you.mp3,placeholder
-ballads,Water Runs Dry,Boyz II Men,assets/audio/water-runs-dry.mp3,placeholder
 ballads,Yesterday,The Beatles,assets/audio/yesterday.mp3,placeholder
 ballads,You and Me,Lifehouse,assets/audio/you-and-me.mp3,placeholder
 ballads,You Were There,Southern Sons,assets/audio/you-were-there.mp3,placeholder
+ballads,Your Body Is a Wonderland,John Mayer,assets/audio/your-body-is-a-wonderland.mp3,placeholder
 ballads,Your Song,Elton John,assets/audio/your-song.mp3,placeholder
