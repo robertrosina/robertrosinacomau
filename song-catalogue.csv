@@ -1,65 +1,95 @@
-﻿section,song,artist,sample_mp3,status
-upbeat,3AM,Matchbox Twenty,assets/audio/3am.mp3,available
-upbeat,7 Days,Craig David,assets/audio/7-days.mp3,available
-upbeat,Beat It,Michael Jackson,assets/audio/beat-it.mp3,available
-upbeat,Better Be Home Soon,Crowded House,assets/audio/better-be-home-soon.mp3,placeholder
-upbeat,Better Man,Pearl Jam,assets/audio/better-man.mp3,placeholder
-upbeat,Boulevard of Broken Dreams,Green Day,assets/audio/boulevard-of-broken-dreams.mp3,available
-upbeat,Breakeven,The Script,assets/audio/breakeven.mp3,available
-upbeat,Counting Stars,OneRepublic,assets/audio/counting-stars.mp3,available
-upbeat,Don't Dream It's Over,Crowded House,assets/audio/don-t-dream-it-s-over.mp3,placeholder
-upbeat,Drops of Jupiter,Train,assets/audio/drops-of-jupiter.mp3,available
-upbeat,I Wanna Dance with Somebody,Whitney Houston,assets/audio/i-wanna-dance-with-somebody.mp3,placeholder
-upbeat,I Want It That Way,Backstreet Boys,assets/audio/i-want-it-that-way.mp3,placeholder
-upbeat,I Want to Hold Your Hand,The Beatles,assets/audio/i-want-to-hold-your-hand.mp3,placeholder
-upbeat,If You Could Only See,Tonic,assets/audio/if-you-could-only-see.mp3,placeholder
-upbeat,Lightning Crashes,Live,assets/audio/lightning-crashes.mp3,placeholder
-upbeat,Livin' on a Prayer,Bon Jovi,assets/audio/livin-on-a-prayer.mp3,placeholder
-upbeat,Love Yourself,Justin Bieber,assets/audio/love-yourself.mp3,placeholder
-upbeat,Lover Lover,Sonia Dada,assets/audio/lover-lover.mp3,placeholder
-upbeat,Man in the Mirror,Michael Jackson,assets/audio/man-in-the-mirror.mp3,placeholder
-upbeat,Push,Matchbox Twenty,assets/audio/push.mp3,placeholder
-upbeat,Señorita,Justin Timberlake,assets/audio/senorita.mp3,placeholder
-upbeat,Shimmer,Fuel,assets/audio/shimmer.mp3,placeholder
-upbeat,Stand by Me,Ben E. King,assets/audio/stand-by-me.mp3,placeholder
-upbeat,Stitches,Shawn Mendes,assets/audio/stitches.mp3,placeholder
-upbeat,Summer of '69,Bryan Adams,assets/audio/summer-of-69.mp3,placeholder
-upbeat,This Love,Maroon 5,assets/audio/this-love.mp3,placeholder
-upbeat,To Be with You,Mr. Big,assets/audio/to-be-with-you.mp3,placeholder
-upbeat,Torn,Natalie Imbruglia,assets/audio/torn.mp3,placeholder
-upbeat,Uptown Girl,Billy Joel,assets/audio/uptown-girl.mp3,placeholder
-upbeat,Wonderwall,Oasis,assets/audio/wonderwall.mp3,placeholder
-upbeat,You Found Me,The Fray,assets/audio/you-found-me.mp3,placeholder
-upbeat,Zombie,The Cranberries,assets/audio/zombie.mp3,placeholder
-ballads,(Everything I Do) I Do It for You,Bryan Adams,assets/audio/everything-i-do-i-do-it-for-you.mp3,available
-ballads,Against All Odds,Phil Collins,assets/audio/against-all-odds.mp3,available
-ballads,All My Life,K-Ci & JoJo,assets/audio/all-my-life.mp3,placeholder
-ballads,All of Me,John Legend,assets/audio/all-of-me.mp3,placeholder
-ballads,Angel of Mine,Monica,assets/audio/angel-of-mine.mp3,placeholder
-ballads,Back at One,Brian McKnight,assets/audio/back-at-one.mp3,placeholder
-ballads,Burn for You,John Farnham,assets/audio/burn-for-you.mp3,placeholder
-ballads,Cry Me a River,Justin Timberlake,assets/audio/cry-me-a-river.mp3,available
-ballads,Faithfully,Journey,assets/audio/faithfully.mp3,placeholder
-ballads,Fields of Gold,Eva Cassidy,assets/audio/fields-of-gold.mp3,placeholder
-ballads,Good Riddance (Time of Your Life),Green Day,assets/audio/good-riddance-time-of-your-life.mp3,placeholder
-ballads,Hero,Mariah Carey,assets/audio/hero.mp3,placeholder
-ballads,Hold Me in Your Arms,Southern Sons,assets/audio/hold-me-in-your-arms.mp3,placeholder
-ballads,How Deep Is Your Love,Bee Gees,assets/audio/how-deep-is-your-love.mp3,available
-ballads,Human Nature,Michael Jackson,assets/audio/human-nature.mp3,placeholder
-ballads,I Don't Want to Miss a Thing,Aerosmith,assets/audio/i-don-t-want-to-miss-a-thing.mp3,placeholder
-ballads,I Swear,All-4-One,assets/audio/i-swear.mp3,placeholder
-ballads,I'll Be There,The Jackson 5,assets/audio/i-ll-be-there.mp3,placeholder
-ballads,Now and Forever,Richard Marx,assets/audio/now-and-forever.mp3,placeholder
-ballads,Ordinary People,John Legend,assets/audio/ordinary-people.mp3,placeholder
-ballads,Over the Rainbow,Eva Cassidy,assets/audio/over-the-rainbow.mp3,placeholder
-ballads,Right Here Waiting,Richard Marx,assets/audio/right-here-waiting.mp3,placeholder
-ballads,She Will Be Loved,Maroon 5,assets/audio/she-will-be-loved.mp3,placeholder
-ballads,The Power of Love,Céline Dion,assets/audio/the-power-of-love.mp3,placeholder
-ballads,Thinking Out Loud,Ed Sheeran,assets/audio/thinking-out-loud.mp3,placeholder
-ballads,This I Promise You,Richard Marx,assets/audio/this-i-promise-you.mp3,placeholder
-ballads,What a Wonderful World,Louis Armstrong,assets/audio/what-a-wonderful-world.mp3,placeholder
-ballads,Yesterday,The Beatles,assets/audio/yesterday.mp3,placeholder
-ballads,You and Me,Lifehouse,assets/audio/you-and-me.mp3,placeholder
-ballads,You Were There,Southern Sons,assets/audio/you-were-there.mp3,placeholder
-ballads,Your Body Is a Wonderland,John Mayer,assets/audio/your-body-is-a-wonderland.mp3,placeholder
-ballads,Your Song,Elton John,assets/audio/your-song.mp3,placeholder
+﻿section,song,artist,sample_mp3,status,arrangement_status
+party,3AM,Matchbox Twenty,assets/audio/3am.mp3,available,established
+party,9 to 5,Dolly Parton,,placeholder,in preparation
+party,Any Way You Want It,Journey,,placeholder,in preparation
+party,Bad,Michael Jackson,,placeholder,in preparation
+party,Beat It,Michael Jackson,assets/audio/beat-it.mp3,available,established
+party,Billie Jean,Michael Jackson,,placeholder,in preparation
+party,Blame It on the Boogie,The Jacksons,,placeholder,in preparation
+party,Bye Bye Bye,NSYNC,,placeholder,in preparation
+party,Counting Stars,OneRepublic,assets/audio/counting-stars.mp3,available,established
+party,Crazy in Love,Beyoncé,,placeholder,in preparation
+party,Domino,Jessie J,,placeholder,in preparation
+party,Don't You Want Me,The Human League,,placeholder,in preparation
+party,Eye of the Tiger,Survivor,,placeholder,in preparation
+party,Faith,George Michael,,placeholder,in preparation
+party,Girls Just Want to Have Fun,Cyndi Lauper,,placeholder,in preparation
+party,Happy,Pharrell Williams,,placeholder,in preparation
+party,I Kissed a Girl,Katy Perry,,placeholder,in preparation
+party,I Wanna Dance with Somebody,Whitney Houston,assets/audio/i-wanna-dance-with-somebody.mp3,placeholder,established
+party,I Want to Hold Your Hand,The Beatles,assets/audio/i-want-to-hold-your-hand.mp3,placeholder,established
+party,I'm Still Standing,Elton John,,placeholder,in preparation
+party,It's Gonna Be Me,NSYNC,,placeholder,in preparation
+party,Jessie's Girl,Rick Springfield,,placeholder,in preparation
+party,La Bamba,Los Lobos,,placeholder,in preparation
+party,Livin' on a Prayer,Bon Jovi,assets/audio/livin-on-a-prayer.mp3,placeholder,established
+party,Moves Like Jagger,Maroon 5,,placeholder,in preparation
+party,Señorita,Justin Timberlake,assets/audio/senorita.mp3,placeholder,established
+party,Shake It Off,Taylor Swift,,placeholder,in preparation
+party,Shape of You,Ed Sheeran,,placeholder,in preparation
+party,Smooth,Santana feat. Rob Thomas,,placeholder,in preparation
+party,Stayin' Alive,Bee Gees,,placeholder,in preparation
+party,Summer of '69,Bryan Adams,assets/audio/summer-of-69.mp3,placeholder,established
+party,Super Freak,Rick James,,placeholder,in preparation
+party,Take on Me,a-ha,,placeholder,in preparation
+party,This Love,Maroon 5,assets/audio/this-love.mp3,placeholder,established
+party,Thriller,Michael Jackson,,placeholder,in preparation
+party,Uptown Girl,Billy Joel,assets/audio/uptown-girl.mp3,placeholder,established
+party,Valerie,Amy Winehouse,,placeholder,in preparation
+party,Wake Me Up Before You Go-Go,Wham!,,placeholder,in preparation
+party,Yeah!,Usher,,placeholder,in preparation
+party,Y.M.C.A.,Village People,,placeholder,in preparation
+midtempo,7 Days,Craig David,assets/audio/7-days.mp3,available,established
+midtempo,Better Be Home Soon,Crowded House,assets/audio/better-be-home-soon.mp3,placeholder,established
+midtempo,Better Man,Pearl Jam,assets/audio/better-man.mp3,placeholder,established
+midtempo,Boulevard of Broken Dreams,Green Day,assets/audio/boulevard-of-broken-dreams.mp3,available,established
+midtempo,Breakeven,The Script,assets/audio/breakeven.mp3,available,established
+midtempo,Don't Dream It's Over,Crowded House,assets/audio/don-t-dream-it-s-over.mp3,placeholder,established
+midtempo,Drops of Jupiter,Train,assets/audio/drops-of-jupiter.mp3,available,established
+midtempo,I Want It That Way,Backstreet Boys,assets/audio/i-want-it-that-way.mp3,placeholder,established
+midtempo,If You Could Only See,Tonic,assets/audio/if-you-could-only-see.mp3,placeholder,established
+midtempo,Lightning Crashes,Live,assets/audio/lightning-crashes.mp3,placeholder,established
+midtempo,Love Yourself,Justin Bieber,assets/audio/love-yourself.mp3,placeholder,established
+midtempo,Lover Lover,Sonia Dada,assets/audio/lover-lover.mp3,placeholder,established
+midtempo,Man in the Mirror,Michael Jackson,assets/audio/man-in-the-mirror.mp3,placeholder,established
+midtempo,Push,Matchbox Twenty,assets/audio/push.mp3,placeholder,established
+midtempo,Shimmer,Fuel,assets/audio/shimmer.mp3,placeholder,established
+midtempo,Stand by Me,Ben E. King,assets/audio/stand-by-me.mp3,placeholder,established
+midtempo,Stitches,Shawn Mendes,assets/audio/stitches.mp3,placeholder,established
+midtempo,To Be with You,Mr. Big,assets/audio/to-be-with-you.mp3,placeholder,established
+midtempo,Torn,Natalie Imbruglia,assets/audio/torn.mp3,placeholder,established
+midtempo,Wonderwall,Oasis,assets/audio/wonderwall.mp3,placeholder,established
+midtempo,You Found Me,The Fray,assets/audio/you-found-me.mp3,placeholder,established
+midtempo,Zombie,The Cranberries,assets/audio/zombie.mp3,placeholder,established
+ballads,(Everything I Do) I Do It for You,Bryan Adams,assets/audio/everything-i-do-i-do-it-for-you.mp3,available,established
+ballads,Against All Odds,Phil Collins,assets/audio/against-all-odds.mp3,available,established
+ballads,All My Life,K-Ci & JoJo,assets/audio/all-my-life.mp3,placeholder,established
+ballads,All of Me,John Legend,assets/audio/all-of-me.mp3,placeholder,established
+ballads,Angel of Mine,Monica,assets/audio/angel-of-mine.mp3,placeholder,established
+ballads,Back at One,Brian McKnight,assets/audio/back-at-one.mp3,placeholder,established
+ballads,Burn for You,John Farnham,assets/audio/burn-for-you.mp3,placeholder,established
+ballads,Cry Me a River,Justin Timberlake,assets/audio/cry-me-a-river.mp3,available,established
+ballads,Faithfully,Journey,assets/audio/faithfully.mp3,placeholder,established
+ballads,Fields of Gold,Eva Cassidy,assets/audio/fields-of-gold.mp3,placeholder,established
+ballads,Good Riddance (Time of Your Life),Green Day,assets/audio/good-riddance-time-of-your-life.mp3,placeholder,established
+ballads,Hero,Mariah Carey,assets/audio/hero.mp3,placeholder,established
+ballads,Hold Me in Your Arms,Southern Sons,assets/audio/hold-me-in-your-arms.mp3,placeholder,established
+ballads,How Deep Is Your Love,Bee Gees,assets/audio/how-deep-is-your-love.mp3,available,established
+ballads,Human Nature,Michael Jackson,assets/audio/human-nature.mp3,placeholder,established
+ballads,I Don't Want to Miss a Thing,Aerosmith,assets/audio/i-don-t-want-to-miss-a-thing.mp3,placeholder,established
+ballads,I Swear,All-4-One,assets/audio/i-swear.mp3,placeholder,established
+ballads,I'll Be There,The Jackson 5,assets/audio/i-ll-be-there.mp3,placeholder,established
+ballads,Now and Forever,Richard Marx,assets/audio/now-and-forever.mp3,placeholder,established
+ballads,Ordinary People,John Legend,assets/audio/ordinary-people.mp3,placeholder,established
+ballads,Over the Rainbow,Eva Cassidy,assets/audio/over-the-rainbow.mp3,placeholder,established
+ballads,Right Here Waiting,Richard Marx,assets/audio/right-here-waiting.mp3,placeholder,established
+ballads,She Will Be Loved,Maroon 5,assets/audio/she-will-be-loved.mp3,placeholder,established
+ballads,The Power of Love,Céline Dion,assets/audio/the-power-of-love.mp3,placeholder,established
+ballads,Thinking Out Loud,Ed Sheeran,assets/audio/thinking-out-loud.mp3,placeholder,established
+ballads,This I Promise You,Richard Marx,assets/audio/this-i-promise-you.mp3,placeholder,established
+ballads,What a Wonderful World,Louis Armstrong,assets/audio/what-a-wonderful-world.mp3,placeholder,established
+ballads,Yesterday,The Beatles,assets/audio/yesterday.mp3,placeholder,established
+ballads,You and Me,Lifehouse,assets/audio/you-and-me.mp3,placeholder,established
+ballads,You Were There,Southern Sons,assets/audio/you-were-there.mp3,placeholder,established
+ballads,Your Body Is a Wonderland,John Mayer,assets/audio/your-body-is-a-wonderland.mp3,placeholder,established
+ballads,Your Song,Elton John,assets/audio/your-song.mp3,placeholder,established
