@@ -12,7 +12,7 @@
 <meta content="website" property="og:type"/>
 <meta content="assets/images/warm-acoustic.jpg" property="og:image"/>
 <link href="favicon.ico" rel="icon"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Fraunces:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"/><link href="assets/css/style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="assets/css/style.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Robert Rosina","jobTitle":"Singer and acoustic guitarist","email":"robertrosina@outlook.com.au","telephone":"+61405113144","areaServed":"Sydney, New South Wales, Australia","url":"https://www.robertrosina.com.au","description":"Solo live vocals and acoustic guitar with optional drum loop accompaniment for Sydney venues and private events."}</script>
 <style>
   html { scroll-behavior: smooth; }
@@ -111,7 +111,24 @@ body{background:var(--cream);color:var(--ink)}
 .pricing-compact,.pricing-media-card{background:#f3e8c8;color:#382a24;border-color:#cbb88e}.rate{background:#f7edcf;border-color:#cbb88e}.rate strong{color:#591e21}
 .repertoire-section{background:#f3e8c8}.song-heading{border-color:#a13636}.song-info strong{color:#382a24}.song-info small,.repertoire-note{color:#51463b}.song-row{background:transparent;border-bottom-color:#cbb88e}.song-number{color:#68533f}.preview-button{background:#ecdfb9;color:#591e21;border-color:#cbb88e}.preview-button:hover,.preview-button.playing{background:#a13636;color:#f7edcf;border-color:#a13636}.preview-pending,.preview-pending[disabled]:hover{background:#ecdfb9;color:#51463b;border-color:#cbb88e}
 .booking-contact{background:#355963;border-top:3px solid #e1a349;color:#f7edcf}.booking-contact .eyebrow{color:#f1bc68}.booking-contact h2{color:#f7edcf}.booking-contact-heading p:not(.eyebrow),.booking-contact-heading .booking-business-details{color:#f7edcf}.booking-contact-link{background:#ecdfb9;color:#591e21}.booking-contact-link span{color:#a13636}.booking-contact-link:hover,.booking-contact-link:focus-visible{background:#e5d1a2}.footer{background:#591e21;color:#f7edcf}.footer a:hover{color:#f1bc68}.audio-dock{background:#355963;color:#f7edcf;border-color:#e1a349}.dock-label{color:#fcebb8}.dock-close{color:#f7edcf}.skip-link{background:#f7edcf;color:#591e21}a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#a13636}
-</style></head>
+</style><style id="unified-typography">
+/* Unified music-site typography and wordmark. */
+:root{--site-font:'DM Sans','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif;--brand-first:#f7edcf;--brand-last:#f1bc68;--brand-subtitle:#fcebb8}
+body,button,input,select,textarea{font-family:var(--site-font)}
+h1,h2,h3,h4,h1 em,h2 em,.song-heading h3,.package h3,.pricing-title strong,.guide-card h2,.catalogue-heading h2,.showreel-copy h2,.booking-contact h2{font-family:var(--site-font);font-weight:700;letter-spacing:-.025em}
+.showreel-copy h2,.catalogue-heading h2,.guide-card h2,.booking-contact h2{font-size:clamp(1.7rem,2.65vw,2.3rem);line-height:1.15}
+.song-heading h3{font-size:clamp(1.35rem,2.1vw,1.8rem);line-height:1.2}
+.pricing-media-card .pricing-title strong{font-size:1.35rem;line-height:1.2}
+.site-header{background:#355963;border-bottom:1px solid #69818a;box-shadow:none}
+.wordmark,.intro-copy .hero-wordmark{font-family:var(--site-font);font-weight:800;letter-spacing:.125em;color:var(--brand-first)}
+.wordmark span,.hero-wordmark-name span{color:var(--brand-last);font-weight:500}
+.wordmark small,.intro-copy .hero-wordmark small{font-family:var(--site-font);color:var(--brand-subtitle);font-weight:700;letter-spacing:.24em}
+.nav-links a{color:var(--brand-first)}.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-last)}
+.menu-toggle span{background:var(--brand-first)}
+.nav-contact,.btn-accent{background:#a13636;color:#f7edcf}
+@media(max-width:790px){.nav-links,.nav-links.open{background:#355963;border-color:#69818a}.intro-copy .hero-wordmark{letter-spacing:.10em}.song-heading h3{font-size:1.35rem}}
+</style>
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="top">
