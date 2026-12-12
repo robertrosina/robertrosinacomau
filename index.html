@@ -150,6 +150,33 @@ body,.repertoire-section,#performance-video,.media-strip{background:#f2ebdd;colo
 .booking-contact-link:hover,.booking-contact-link:focus-visible{background:#f2ebdd}
 .audio-dock{border-color:#69818a}
 </style>
+<style id="repertoire-panels">
+/* Distinct light warm-ivory panels for each repertoire category. */
+.song-section {
+  box-sizing: border-box;
+  background: #faf6ed;
+  border: 1px solid #d8d0c1;
+  border-radius: 10px;
+  padding: 26px 30px 18px;
+  margin-top: 28px;
+  box-shadow: 0 2px 8px rgba(48,54,55,.035);
+}
+.song-section .song-heading { margin: 0 0 7px; padding-bottom: 15px; }
+.song-section .song-row { border-bottom-color: #e0d9cc; }
+.song-section .preview-button { background: #f2ebdd; }
+.song-section .preview-button:hover,.song-section .preview-button.playing { background: #355963; color: #f2ebdd; }
+@media (max-width:790px) {
+  .song-section { padding: 18px 16px 10px; margin-top: 20px; }
+  .song-section .song-heading > div { gap: 9px; }
+  .song-section .song-heading { gap: 10px; align-items: center; }
+  .song-section .song-heading > span { white-space: nowrap; }
+}
+@media (max-width:450px) {
+  .song-section { padding: 16px 12px 8px; }
+  .song-section .song-heading h3 { font-size: 1.15rem; }
+  .song-section .song-heading > span { font-size: 10px; }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
