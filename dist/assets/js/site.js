@@ -2,6 +2,13 @@
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
+  const header = document.querySelector('.site-header');
+  function syncHeader() {
+    header?.classList.toggle('is-scrolled', window.scrollY > 36);
+  }
+  window.addEventListener('scroll', syncHeader, { passive: true });
+  syncHeader();
+
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.getElementById('primaryNav');
   function closeMenu() {
@@ -19,6 +26,20 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
   document.addEventListener('click', e => { if (nav && !nav.contains(e.target) && !menuButton?.contains(e.target)) closeMenu(); });
 
+
+  const showreel = document.getElementById('playShowreel');
+  showreel?.addEventListener('click', e => {
+    e.preventDefault();
+    const frame = document.createElement('iframe');
+    frame.title = 'Robert Rosina – Performance video';
+    frame.src = 'https://www.youtube-nocookie.com/embed/bZAro_2_oz4?autoplay=1';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    showreel.replaceWith(frame);
+    frame.focus();
+  });
+
   const search = document.getElementById('songSearch');
   const filterButtons = Array.from(document.querySelectorAll('.filter'));
   const songRows = Array.from(document.querySelectorAll('.song-row'));
@@ -30,7 +51,7 @@
     const term = normalise(search?.value.trim());
     let total = 0;
     songRows.forEach(row => {
-      const matchesGroup = filter === 'all' || row.dataset.genre === filter;
+      const matchesGroup = filter === 'all' || (filter === 'audio' ? row.dataset.hasAudio === 'true' : row.dataset.genre === filter);
       const matchesSearch = normalise(row.dataset.search).includes(term);
       row.hidden = !(matchesGroup && matchesSearch);
       if (!row.hidden) total += 1;
@@ -43,10 +64,19 @@
     if (emptyLabel) emptyLabel.hidden = total > 0;
   }
   search?.addEventListener('input', filterSongs);
-  filterButtons.forEach(button => button.addEventListener('click', () => {
-    filter = button.dataset.filter;
-    filterButtons.forEach(btn => { const selected = btn === button; btn.classList.toggle('active', selected); btn.setAttribute('aria-pressed', String(selected)); });
+  function setFilter(nextFilter) {
+    filter = nextFilter;
+    filterButtons.forEach(btn => { const selected = btn.dataset.filter === filter; btn.classList.toggle('active', selected); btn.setAttribute('aria-pressed', String(selected)); });
     filterSongs();
+  }
+  filterButtons.forEach(button => button.addEventListener('click', () => setFilter(button.dataset.filter)));
+  document.querySelectorAll('[data-show-samples]').forEach(link => link.addEventListener('click', () => {
+    if (search) search.value = '';
+    setFilter('audio');
+  }));
+  nav?.querySelectorAll('a[href="#repertoire"]').forEach(link => link.addEventListener('click', () => {
+    if (search) search.value = '';
+    setFilter('all');
   }));
   filterSongs();
 
