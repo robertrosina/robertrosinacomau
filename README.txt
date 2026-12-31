@@ -1,7 +1,7 @@
 ROBERT ROSINA — COMPACT BOOKING WEBSITE
 ======================================
 
-Full-bleed photographic hero with overlaid navigation and introduction. Editorial teal, ivory and gold booking website with established photo, biography, performance
+Compact sticky navigation followed directly by the performance video. Editorial teal, ivory and gold booking website with performance
 video, Sydney prices, five performance programmes, 85-song repertoire,
 11 recorded song previews, current downloadable brochure and contact details.
 Original CNAME and static hosting structure are preserved.
