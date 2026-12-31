@@ -13,7 +13,20 @@
 <meta content="assets/images/warm-acoustic.jpg" property="og:image"/>
 <link href="favicon.ico" rel="icon"/>
 <link rel="preload" as="font" href="assets/fonts/cormorant-regular.woff" type="font/woff" crossorigin/>
-<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="assets/css/style.css?v=solid-nav-2" rel="stylesheet"/>
+<style id="solid-navigation">
+header.site-header,
+header.site-header.is-scrolled,
+header.site-header:not(.is-scrolled),
+header.site-header:not(.is-scrolled):not(:has(.nav-links.open)) {
+  position: sticky !important;
+  top: 0 !important;
+  background: #143334 !important;
+  border-bottom: 1px solid #ffffff20 !important;
+  opacity: 1 !important;
+  transition: none !important;
+}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Robert Rosina","jobTitle":"Singer and acoustic guitarist","email":"robertrosina@outlook.com.au","telephone":"+61405113144","areaServed":"Sydney, New South Wales, Australia","url":"https://www.robertrosina.com.au","description":"Solo live vocals and acoustic guitar with optional drum loop accompaniment for Sydney venues and private events."}</script>
 
 
@@ -221,6 +234,6 @@
 </section></main>
 <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Robert Rosina</span><span>Live acoustic music · Sydney, NSW · ABN 80 523 410 407</span><a href="#top">Back to top ↑</a></div></footer>
 <div aria-live="polite" class="audio-dock" hidden="" id="audioDock"><div class="audio-dock-info"><span class="dock-label">NOW PLAYING · SHORT PREVIEW</span><strong id="dockTitle">Song title</strong><span id="dockArtist"></span></div><audio controls="" id="audioPlayer" preload="none">Your browser does not support audio.</audio><button aria-label="Close audio player" class="dock-close" id="dockClose" type="button">×</button></div>
-<script defer="" src="assets/js/site.js"></script>
+<script defer="" src="assets/js/site.js?v=solid-nav-2"></script>
 </body>
 </html>
