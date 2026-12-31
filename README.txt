@@ -2,7 +2,7 @@ ROBERT ROSINA — COMPACT BOOKING WEBSITE
 ======================================
 
 Full-bleed photographic hero with overlaid navigation and introduction. Editorial teal, ivory and gold booking website with established photo, biography, performance
-video, Sydney prices, four performance programmes, 87-song repertoire,
+video, Sydney prices, five performance programmes, 85-song repertoire,
 11 recorded song previews, current downloadable brochure and contact details.
 Original CNAME and static hosting structure are preserved.
 Locally hosted Cormorant and DM Sans fonts include their OFL licences in
@@ -11,17 +11,18 @@ the direct YouTube link remains available.
 
 PROGRAMMES
 ----------
-Party & Dance          3 sets / 35 songs
-Pub & Singalong        3 sets / 34 songs
-Relaxed Acoustic       3 sets / 35 songs
+Mixed Repertoire       3 sets / 36 songs (first two are the core programme)
+Party & Dance          2 sets / 24 songs
+Pub & Singalong        2 sets / 24 songs
+Relaxed Acoustic       2 sets / 24 songs
 Romantic & Intimate    2 sets / 24 songs
 
 The cards open the corresponding sample setlist pages in the brochure.
-The brochure running orders match the current MobileSheets programmes.
+The brochure running orders match the eleven performance sets in the current MobileSheets file. The private requests/reserve list and ratings are not published.
 
 AUDIO FILES — RECORDED SAMPLES AND PLACEHOLDERS
 ----------------------------------------------
-The complete 87-song repertoire remains visible. Only songs with actual
+The complete 85-song repertoire remains visible. Only songs with actual
 recordings have a Listen button. Retained audio assets, including inactive
 placeholders, remain available for future replacement. The catalogue can
 be searched by song or artist and filtered to show recorded samples only.
@@ -43,7 +44,7 @@ PDF
 ---
 The brochure and programme cards point to:
 assets/documents/Robert_Rosina_Repertoire_and_Sample_Setlists.pdf
-The PDF includes current Sydney pricing, the 87-song repertoire and four
+The PDF includes current Sydney pricing, the 85-song repertoire and five
 performance programmes with eleven suggested running orders.
 
 PRICING
